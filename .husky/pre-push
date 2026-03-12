@@ -1,0 +1,11 @@
+cd wallet
+
+echo "🔍 pre-push: TypeScript compilation check..."
+npx tsc --noEmit
+echo "✅ TypeScript OK"
+
+echo "🧪 pre-push: Unit tests..."
+npx jest --passWithNoTests
+echo "✅ Unit tests passed"
+
+echo "✅ All pre-push checks passed."
